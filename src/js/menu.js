@@ -1,10 +1,5 @@
 /*
-  Menu repliable — visible sur toutes les pages, par ex. /index.html
-  (bouton « Ouvrir le menu » en haut à droite).
-  Code généré par IA : Claude Opus 5.5 (Anthropic), décembre 2026.
-  Prompt : « Écris un menu repliable accessible en JS : aria-expanded,
-  bloquer le défilement quand il est ouvert, fermer avec Échap,
-  remettre le focus sur le bouton. »
+  menu.js
 */
 
 // On signale que le JS marche : le CSS cache alors le menu (classe .js)

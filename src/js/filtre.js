@@ -1,10 +1,5 @@
 /*
-  Filtre de la programmation — visible sur /programmation.html
-  (encadré « Filtrer la programmation » : style + mois, bouton « Filtrer »).
-  Code généré par IA : Claude Opus 5.5 (Anthropic), décembre 2026.
-  Prompt : « Écris en JS un filtre des concerts par style et par mois
-  avec des data-attributs sur les cartes, et un texte qui annonce
-  le nombre de concerts affichés (aria-live). »
+  filtre.js
 */
 
 const formulaire = document.querySelector('#filtre');
